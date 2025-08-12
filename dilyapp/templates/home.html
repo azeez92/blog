@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% load static %}
+
+
+
+{% block content   %}
+<h1>Latest News</h1>
+<div>
+  
+  {% for story in Stories  %}
+  {% if story.image  %}
+  {{ story.title }}
+  
+  {% endif %}
+  
+  <p>{{story.title}}</p>
+ <p> {{story.content }}</p>
+  
+  
+  {% comment %} <p>{{story.pub_date | date: " d F, Y"}} | {{ story.category }}</p> {% endcomment %}
+  
+  <a href="">Read</a>
+  
+  {% endfor %}
+    
+  
+</div>
+{% endblock %}
